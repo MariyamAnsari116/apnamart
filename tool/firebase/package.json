@@ -1,0 +1,15 @@
+{
+  "name": "apna-mart-firebase-tools",
+  "private": true,
+  "description": "Admin scripts for Apna Mart: seed the Firestore catalog and grant admin access. Run on your own computer only - never ship these with the app.",
+  "type": "commonjs",
+  "scripts": {
+    "seed": "node seed_firestore.js",
+    "seed:dry": "node seed_firestore.js --dry-run",
+    "set-admin": "node set_admin.js"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "firebase-admin": "^14.5.0"
+  }
+}

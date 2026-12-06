@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "497054215680",
+    "project_id": "apna-mart-f930e",
+    "storage_bucket": "apna-mart-f930e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:497054215680:android:c9c570c8017b36d1dff2e5",
+        "android_client_info": {
+          "package_name": "com.example.apna_mart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqMA2ugBAiWtOhWiXXBb7bdAT4LaCFNyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

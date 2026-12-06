@@ -1,0 +1,924 @@
+{
+  "_comment": "Initial catalog for Apna Mart. Loaded by tool/firebase/seed_firestore.js. Prices are in rupees. image = bundled asset path or https URL. tint = #RRGGBB.",
+  "categories": [
+    {
+      "id": "vegetables",
+      "name": "Vegetables",
+      "image": "lib/assets/images/leaf.png",
+      "tint": "#E1F2E6",
+      "subCategories": [
+        "Leafy greens",
+        "Root vegetables",
+        "Fresh herbs",
+        "Fruit vegetables"
+      ],
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "fruits",
+      "name": "Fruits",
+      "image": "lib/assets/images/apple.png",
+      "tint": "#FCE3DC",
+      "subCategories": [
+        "Seasonal",
+        "Citrus",
+        "Tropical"
+      ],
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "dairy",
+      "name": "Dairy",
+      "image": "lib/assets/images/milk.png",
+      "tint": "#E1EEFA",
+      "subCategories": [
+        "Milk",
+        "Flavoured milk",
+        "Milk powder"
+      ],
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "bakery",
+      "name": "Bakery",
+      "image": "lib/assets/images/bread.png",
+      "tint": "#FBEBD3",
+      "subCategories": [
+        "Bread",
+        "Buns"
+      ],
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "pantry",
+      "name": "Rice & Pantry",
+      "image": "lib/assets/images/rice.png",
+      "tint": "#FBEFD0",
+      "subCategories": [
+        "Rice",
+        "Flour"
+      ],
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "oils",
+      "name": "Oils & Ghee",
+      "image": "lib/assets/images/oil.png",
+      "tint": "#FBEFD0",
+      "subCategories": [
+        "Cooking oil",
+        "Ghee"
+      ],
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "eggs",
+      "name": "Eggs",
+      "image": "lib/assets/images/eggs.png",
+      "tint": "#FBEBD3",
+      "subCategories": [
+        "Farm eggs"
+      ],
+      "sortOrder": 7,
+      "isActive": true
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Fresh Tomatoes",
+      "unit": "1 kg",
+      "categoryId": "vegetables",
+      "subCategory": "Fruit vegetables",
+      "price": 180,
+      "rating": 4.7,
+      "reviews": 128,
+      "image": "lib/assets/images/tomato.png",
+      "tint": "#FCE3DC",
+      "packs": [
+        {
+          "label": "500 g",
+          "multiplier": 0.5
+        },
+        {
+          "label": "1 kg",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 kg",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Ripe, juicy tomatoes sourced from local farms. Great for curries, salads and chutneys. Washed, sorted and packed in a breathable bag the same morning.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 1,
+      "isDealOfTheDay": false,
+      "oldPrice": 220,
+      "badge": null
+    },
+    {
+      "id": "p2",
+      "name": "Spinach (Palak)",
+      "unit": "500 g",
+      "categoryId": "vegetables",
+      "subCategory": "Leafy greens",
+      "price": 70,
+      "rating": 4.6,
+      "reviews": 96,
+      "image": "lib/assets/images/leaf.png",
+      "tint": "#E1F2E6",
+      "packs": [
+        {
+          "label": "250 g",
+          "multiplier": 0.5
+        },
+        {
+          "label": "500 g",
+          "multiplier": 1.0
+        },
+        {
+          "label": "1 kg",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Tender green spinach leaves, washed and trimmed. Perfect for saag, soups and smoothies.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 2,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": "New"
+    },
+    {
+      "id": "p3",
+      "name": "Potatoes",
+      "unit": "1 kg",
+      "categoryId": "vegetables",
+      "subCategory": "Root vegetables",
+      "price": 90,
+      "rating": 4.6,
+      "reviews": 143,
+      "image": "lib/assets/images/potato.png",
+      "tint": "#F6E6D0",
+      "packs": [
+        {
+          "label": "500 g",
+          "multiplier": 0.5
+        },
+        {
+          "label": "1 kg",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 kg",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Firm, all-purpose potatoes that hold their shape for frying, boiling and curries.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 3,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p4",
+      "name": "Onions",
+      "unit": "1 kg",
+      "categoryId": "vegetables",
+      "subCategory": "Root vegetables",
+      "price": 120,
+      "rating": 4.6,
+      "reviews": 171,
+      "image": "lib/assets/images/onion.png",
+      "tint": "#F4DDE6",
+      "packs": [
+        {
+          "label": "500 g",
+          "multiplier": 0.5
+        },
+        {
+          "label": "1 kg",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 kg",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Sharp, flavourful red onions. A kitchen staple for every recipe.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 4,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p5",
+      "name": "Carrots",
+      "unit": "1 kg",
+      "categoryId": "vegetables",
+      "subCategory": "Root vegetables",
+      "price": 110,
+      "rating": 4.5,
+      "reviews": 88,
+      "image": "lib/assets/images/carrot.png",
+      "tint": "#FDE6D2",
+      "packs": [
+        {
+          "label": "500 g",
+          "multiplier": 0.5
+        },
+        {
+          "label": "1 kg",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 kg",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Sweet, crunchy carrots. Great raw, in salads, or cooked into halwa.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 5,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p6",
+      "name": "Fresh Coriander",
+      "unit": "1 bunch",
+      "categoryId": "vegetables",
+      "subCategory": "Fresh herbs",
+      "price": 40,
+      "rating": 4.4,
+      "reviews": 52,
+      "image": "lib/assets/images/leaf.png",
+      "tint": "#E1F2E6",
+      "packs": [
+        {
+          "label": "1 bunch",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 bunch",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Fragrant coriander (dhania) leaves to finish curries, chutneys and salads.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 6,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p7",
+      "name": "Mint (Pudina)",
+      "unit": "1 bunch",
+      "categoryId": "vegetables",
+      "subCategory": "Fresh herbs",
+      "price": 30,
+      "rating": 4.5,
+      "reviews": 47,
+      "image": "lib/assets/images/leaf.png",
+      "tint": "#E1F2E6",
+      "packs": [
+        {
+          "label": "1 bunch",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 bunch",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Cool, fresh mint leaves for raita, chutney and chai.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 7,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p8",
+      "name": "Fenugreek (Methi)",
+      "unit": "500 g",
+      "categoryId": "vegetables",
+      "subCategory": "Leafy greens",
+      "price": 60,
+      "rating": 4.3,
+      "reviews": 39,
+      "image": "lib/assets/images/leaf.png",
+      "tint": "#E1F2E6",
+      "packs": [
+        {
+          "label": "250 g",
+          "multiplier": 0.5
+        },
+        {
+          "label": "500 g",
+          "multiplier": 1.0
+        },
+        {
+          "label": "1 kg",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Slightly bitter, aromatic methi leaves for parathas and curries.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 8,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p9",
+      "name": "Cucumber",
+      "unit": "1 kg",
+      "categoryId": "vegetables",
+      "subCategory": "Fruit vegetables",
+      "price": 95,
+      "rating": 4.4,
+      "reviews": 61,
+      "image": "lib/assets/images/leaf.png",
+      "tint": "#E1F2E6",
+      "packs": [
+        {
+          "label": "500 g",
+          "multiplier": 0.5
+        },
+        {
+          "label": "1 kg",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 kg",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Crisp and cooling cucumbers for salads and raita.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 9,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p10",
+      "name": "Lettuce",
+      "unit": "1 piece",
+      "categoryId": "vegetables",
+      "subCategory": "Leafy greens",
+      "price": 120,
+      "rating": 4.4,
+      "reviews": 33,
+      "image": "lib/assets/images/leaf.png",
+      "tint": "#E1F2E6",
+      "packs": [
+        {
+          "label": "1 piece",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 piece",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Crunchy lettuce heads for salads and sandwiches.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 10,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p11",
+      "name": "Red Apples",
+      "unit": "1 kg",
+      "categoryId": "fruits",
+      "subCategory": "Seasonal",
+      "price": 340,
+      "rating": 4.6,
+      "reviews": 210,
+      "image": "lib/assets/images/apple.png",
+      "tint": "#FCE3DC",
+      "packs": [
+        {
+          "label": "500 g",
+          "multiplier": 0.5
+        },
+        {
+          "label": "1 kg",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 kg",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Crisp, sweet red apples. Great as a snack or sliced into fruit chaat.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 11,
+      "isDealOfTheDay": false,
+      "oldPrice": 400,
+      "badge": null
+    },
+    {
+      "id": "p12",
+      "name": "Fresh Oranges",
+      "unit": "1 kg",
+      "categoryId": "fruits",
+      "subCategory": "Citrus",
+      "price": 260,
+      "rating": 4.4,
+      "reviews": 134,
+      "image": "lib/assets/images/orange.png",
+      "tint": "#FBEBD3",
+      "packs": [
+        {
+          "label": "500 g",
+          "multiplier": 0.5
+        },
+        {
+          "label": "1 kg",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 kg",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Juicy, sweet oranges rich in vitamin C.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 12,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p13",
+      "name": "Bananas",
+      "unit": "1 dozen",
+      "categoryId": "fruits",
+      "subCategory": "Tropical",
+      "price": 150,
+      "rating": 4.5,
+      "reviews": 187,
+      "image": "lib/assets/images/banana.png",
+      "tint": "#FBEFD0",
+      "packs": [
+        {
+          "label": "6 eggs",
+          "multiplier": 0.5
+        },
+        {
+          "label": "1 dozen",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 dozen",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Naturally sweet bananas, picked ripe and ready to eat.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 13,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p14",
+      "name": "Fresh Milk",
+      "unit": "1 litre",
+      "categoryId": "dairy",
+      "subCategory": "Milk",
+      "price": 290,
+      "rating": 4.7,
+      "reviews": 302,
+      "image": "lib/assets/images/milk.png",
+      "tint": "#E1EEFA",
+      "packs": [
+        {
+          "label": "500 ml",
+          "multiplier": 0.5
+        },
+        {
+          "label": "1 litre",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 litre",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Farm-fresh pasteurised milk, delivered cold.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 14,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p15",
+      "name": "Full Cream Milk",
+      "unit": "1 litre",
+      "categoryId": "dairy",
+      "subCategory": "Milk",
+      "price": 310,
+      "rating": 4.6,
+      "reviews": 190,
+      "image": "lib/assets/images/milk.png",
+      "tint": "#E1EEFA",
+      "packs": [
+        {
+          "label": "500 ml",
+          "multiplier": 0.5
+        },
+        {
+          "label": "1 litre",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 litre",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Rich, creamy full cream milk, ideal for chai and desserts.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 15,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p16",
+      "name": "Chocolate Milk",
+      "unit": "250 ml",
+      "categoryId": "dairy",
+      "subCategory": "Flavoured milk",
+      "price": 90,
+      "rating": 4.5,
+      "reviews": 76,
+      "image": "lib/assets/images/choco_milk.png",
+      "tint": "#EFE0D8",
+      "packs": [
+        {
+          "label": "250 ml",
+          "multiplier": 1.0
+        }
+      ],
+      "description": "Chilled chocolate flavoured milk in a handy pack.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 16,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p17",
+      "name": "Milk Powder",
+      "unit": "900 g",
+      "categoryId": "dairy",
+      "subCategory": "Milk powder",
+      "price": 1480,
+      "rating": 4.5,
+      "reviews": 58,
+      "image": "lib/assets/images/milk_powder.png",
+      "tint": "#FBEFD0",
+      "packs": [
+        {
+          "label": "900 g",
+          "multiplier": 1.0
+        }
+      ],
+      "description": "Full cream milk powder for tea, coffee and baking.",
+      "stock": 0,
+      "isActive": true,
+      "sortOrder": 17,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p19",
+      "name": "Sandwich Bread",
+      "unit": "1 pack",
+      "categoryId": "bakery",
+      "subCategory": "Bread",
+      "price": 160,
+      "rating": 4.5,
+      "reviews": 112,
+      "image": "lib/assets/images/bread.png",
+      "tint": "#FBEBD3",
+      "packs": [
+        {
+          "label": "1 pack",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 pack",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Soft sliced sandwich bread, baked fresh every morning.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 18,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p20",
+      "name": "Brown Bread",
+      "unit": "1 pack",
+      "categoryId": "bakery",
+      "subCategory": "Bread",
+      "price": 180,
+      "rating": 4.4,
+      "reviews": 70,
+      "image": "lib/assets/images/bread.png",
+      "tint": "#FBEBD3",
+      "packs": [
+        {
+          "label": "1 pack",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 pack",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Wholewheat brown bread with a hearty texture.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 19,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p21",
+      "name": "Basmati Rice",
+      "unit": "5 kg",
+      "categoryId": "pantry",
+      "subCategory": "Rice",
+      "price": 1650,
+      "rating": 4.7,
+      "reviews": 240,
+      "image": "lib/assets/images/rice.png",
+      "tint": "#FBEFD0",
+      "packs": [
+        {
+          "label": "2 kg",
+          "multiplier": 0.4
+        },
+        {
+          "label": "5 kg",
+          "multiplier": 1.0
+        },
+        {
+          "label": "10 kg",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Long grain aged basmati rice. Fluffy, fragrant and perfect for biryani.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 20,
+      "isDealOfTheDay": true,
+      "oldPrice": 1800,
+      "badge": null
+    },
+    {
+      "id": "p22",
+      "name": "Wheat Flour (Atta)",
+      "unit": "5 kg",
+      "categoryId": "pantry",
+      "subCategory": "Flour",
+      "price": 980,
+      "rating": 4.5,
+      "reviews": 150,
+      "image": "lib/assets/images/rice.png",
+      "tint": "#FBEFD0",
+      "packs": [
+        {
+          "label": "2 kg",
+          "multiplier": 0.4
+        },
+        {
+          "label": "5 kg",
+          "multiplier": 1.0
+        },
+        {
+          "label": "10 kg",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Stone-ground whole wheat atta for soft rotis.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 21,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p23",
+      "name": "Cooking Oil",
+      "unit": "1 litre",
+      "categoryId": "oils",
+      "subCategory": "Cooking oil",
+      "price": 630,
+      "rating": 4.5,
+      "reviews": 98,
+      "image": "lib/assets/images/oil.png",
+      "tint": "#FBEFD0",
+      "packs": [
+        {
+          "label": "500 ml",
+          "multiplier": 0.5
+        },
+        {
+          "label": "1 litre",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 litre",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Refined cooking oil for everyday frying and cooking.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 22,
+      "isDealOfTheDay": false,
+      "oldPrice": 700,
+      "badge": null
+    },
+    {
+      "id": "p24",
+      "name": "Desi Ghee",
+      "unit": "1 kg",
+      "categoryId": "oils",
+      "subCategory": "Ghee",
+      "price": 1850,
+      "rating": 4.8,
+      "reviews": 77,
+      "image": "lib/assets/images/oil.png",
+      "tint": "#FBEFD0",
+      "packs": [
+        {
+          "label": "500 g",
+          "multiplier": 0.5
+        },
+        {
+          "label": "1 kg",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 kg",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Rich, aromatic desi ghee made the traditional way.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 23,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    },
+    {
+      "id": "p18",
+      "name": "Farm Eggs",
+      "unit": "1 dozen",
+      "categoryId": "eggs",
+      "subCategory": "Farm eggs",
+      "price": 360,
+      "rating": 4.6,
+      "reviews": 205,
+      "image": "lib/assets/images/eggs.png",
+      "tint": "#FBEBD3",
+      "packs": [
+        {
+          "label": "6 eggs",
+          "multiplier": 0.5
+        },
+        {
+          "label": "1 dozen",
+          "multiplier": 1.0
+        },
+        {
+          "label": "2 dozen",
+          "multiplier": 2.0
+        }
+      ],
+      "description": "Fresh farm eggs, collected daily.",
+      "stock": 100,
+      "isActive": true,
+      "sortOrder": 24,
+      "isDealOfTheDay": false,
+      "oldPrice": null,
+      "badge": null
+    }
+  ],
+  "coupons": [
+    {
+      "code": "FRESH100",
+      "title": "First order discount",
+      "description": "On orders above Rs. 1,500. One use per account.",
+      "badgeTop": "Rs. 100",
+      "badgeBottom": "OFF",
+      "type": "flat",
+      "value": 100,
+      "minSubtotal": 1500,
+      "isActive": true,
+      "oneTimePerUser": true,
+      "expiresAt": "2027-12-31T23:59:59Z"
+    },
+    {
+      "code": "WEEKEND",
+      "title": "Free delivery weekend",
+      "description": "Valid on Saturday and Sunday for all orders.",
+      "badgeTop": "Free",
+      "badgeBottom": "DELIVERY",
+      "type": "freeDelivery",
+      "value": 0,
+      "minSubtotal": 0,
+      "isActive": true,
+      "oneTimePerUser": false,
+      "expiresAt": null
+    }
+  ],
+  "banners": [
+    {
+      "id": "banner1",
+      "tag": "FREE DELIVERY OVER RS. 2,000",
+      "title": "Fresh vegetables, picked today",
+      "buttonLabel": "Shop now",
+      "categoryId": "vegetables",
+      "imageBack": "lib/assets/images/leaf.png",
+      "imageFront": "lib/assets/images/tomato.png",
+      "isActive": true,
+      "sortOrder": 1,
+      "startsAt": null,
+      "endsAt": null
+    },
+    {
+      "id": "banner2",
+      "tag": "DAIRY FRESH",
+      "title": "Milk and eggs, delivered cold",
+      "buttonLabel": "Shop dairy",
+      "categoryId": "dairy",
+      "imageBack": "lib/assets/images/milk.png",
+      "imageFront": "lib/assets/images/eggs.png",
+      "isActive": true,
+      "sortOrder": 2,
+      "startsAt": null,
+      "endsAt": null
+    },
+    {
+      "id": "banner3",
+      "tag": "BAKED THIS MORNING",
+      "title": "Warm bread, every day",
+      "buttonLabel": "Shop bakery",
+      "categoryId": "bakery",
+      "imageBack": "lib/assets/images/bread.png",
+      "imageFront": "lib/assets/images/bread.png",
+      "isActive": true,
+      "sortOrder": 3,
+      "startsAt": null,
+      "endsAt": null
+    }
+  ],
+  "counters": {
+    "orders": {
+      "value": 10481
+    }
+  }
+}
